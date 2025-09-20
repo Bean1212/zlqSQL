@@ -1,0 +1,13 @@
+2025-09-09 21:29:32,035 - storage - INFO - _log_with_context:97 - StorageManager initialized successfully | Context: buffer_size=100 | data_file=data/database.db | meta_file=data\metadata.json | auto_flush_interval=30
+2025-09-09 21:29:32,037 - storage - INFO - _log_with_context:97 - Performance: page_allocation:allocate_page completed in 0.0020s | Context: avg_time=0.0020s
+2025-09-09 21:29:32,037 - storage - INFO - _log_with_context:97 - Allocated new page 1
+2025-09-09 21:29:32,037 - storage - INFO - _log_with_context:97 - Performance: allocate_page:allocate_page completed in 0.0020s | Context: avg_time=0.0020s
+2025-09-09 21:29:32,037 - storage - INFO - _log_with_context:97 - Performance: buffer_put:put completed in 0.0000s | Context: avg_time=0.0013s
+2025-09-09 21:29:32,038 - storage - INFO - _log_with_context:97 - Performance: write_page:write_page completed in 0.0010s | Context: avg_time=0.0013s
+2025-09-09 21:29:32,041 - storage - INFO - _log_with_context:97 - Performance: page_write:write_page_to_disk completed in 0.0030s | Context: avg_time=0.0016s
+2025-09-09 21:29:32,041 - storage - INFO - _log_with_context:97 - Flushed all dirty pages | Context: pages_flushed=1 | flush_count=1
+2025-09-09 21:29:32,041 - storage - INFO - _log_with_context:97 - Performance: flush_all_pages:flush_all_pages completed in 0.0030s | Context: avg_time=0.0018s
+2025-09-09 21:29:32,041 - storage - INFO - _log_with_context:97 - Starting StorageManager shutdown
+2025-09-09 21:29:32,041 - storage - INFO - _log_with_context:97 - Flushed all dirty pages | Context: pages_flushed=0 | flush_count=2
+2025-09-09 21:29:32,041 - storage - INFO - _log_with_context:97 - Performance: flush_all_pages:flush_all_pages completed in 0.0000s | Context: avg_time=0.0016s
+2025-09-09 21:29:32,043 - storage - INFO - _log_with_context:97 - StorageManager shutdown completed successfully | Context: pages_flushed=0 | total_operations=1 | total_flushes=2 | final_cache_hit_rate=0.0 | uptime_seconds=0.01

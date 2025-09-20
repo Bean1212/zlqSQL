@@ -1,0 +1,19 @@
+{
+  "checkpoint_lsn": 40,
+  "checkpoint_time": 1758269420.2354069,
+  "start_lsn": 37,
+  "end_lsn": 39,
+  "dirty_pages": {
+    "109": 14,
+    "110": 19,
+    "111": 24,
+    "112": 30,
+    "113": 31
+  },
+  "active_transactions": [
+    1,
+    2
+  ],
+  "file_number": 129,
+  "file_offset": 89932
+}

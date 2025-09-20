@@ -1,0 +1,910 @@
+{
+  "next_page_id": 113,
+  "free_pages": [],
+  "allocated_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+  ],
+  "page_usage": {
+    "1": {
+      "allocated_time": 1757987366.0409317,
+      "access_count": 7,
+      "last_access": 1758024786.429504,
+      "tablespace": "user_data"
+    },
+    "2": {
+      "allocated_time": 1757987366.0419414,
+      "access_count": 1,
+      "last_access": 1757987570.2906783,
+      "tablespace": "user_data"
+    },
+    "3": {
+      "allocated_time": 1757987366.0419414,
+      "access_count": 1,
+      "last_access": 1757987570.2917473,
+      "tablespace": "user_data"
+    },
+    "4": {
+      "allocated_time": 1757987366.0430381,
+      "access_count": 1,
+      "last_access": 1757987570.2917473,
+      "tablespace": "user_data"
+    },
+    "5": {
+      "allocated_time": 1757988944.8120306,
+      "access_count": 17,
+      "last_access": 1758267950.4729996,
+      "tablespace": "user_data"
+    },
+    "6": {
+      "allocated_time": 1757988944.8140292,
+      "access_count": 15,
+      "last_access": 1758030427.9507146,
+      "tablespace": "user_data"
+    },
+    "7": {
+      "allocated_time": 1757988944.8140292,
+      "access_count": 15,
+      "last_access": 1758030427.9521887,
+      "tablespace": "user_data"
+    },
+    "8": {
+      "allocated_time": 1757988944.8153787,
+      "access_count": 0,
+      "last_access": null,
+      "tablespace": "user_data"
+    },
+    "9": {
+      "allocated_time": 1757990351.8659904,
+      "access_count": 15,
+      "last_access": 1758030427.9527712,
+      "tablespace": "user_data"
+    },
+    "10": {
+      "allocated_time": 1757990351.8680305,
+      "access_count": 14,
+      "last_access": 1758030427.9532871,
+      "tablespace": "user_data"
+    },
+    "11": {
+      "allocated_time": 1757990351.8690598,
+      "access_count": 15,
+      "last_access": 1758072515.5541372,
+      "tablespace": "user_data"
+    },
+    "12": {
+      "allocated_time": 1757990351.8705246,
+      "access_count": 14,
+      "last_access": 1758030427.9542627,
+      "tablespace": "user_data"
+    },
+    "13": {
+      "allocated_time": 1757991343.6281564,
+      "access_count": 21,
+      "last_access": 1758030427.9557235,
+      "tablespace": "user_data"
+    },
+    "14": {
+      "allocated_time": 1757991343.6291564,
+      "access_count": 19,
+      "last_access": 1758030427.9569216,
+      "tablespace": "user_data"
+    },
+    "15": {
+      "allocated_time": 1757991343.6301558,
+      "access_count": 1,
+      "last_access": 1757991434.6433332,
+      "tablespace": "user_data"
+    },
+    "16": {
+      "allocated_time": 1757991343.631156,
+      "access_count": 1,
+      "last_access": 1757991434.6443474,
+      "tablespace": "user_data"
+    },
+    "17": {
+      "allocated_time": 1758009871.9918983,
+      "access_count": 12,
+      "last_access": 1758030427.9569216,
+      "tablespace": "user_data"
+    },
+    "18": {
+      "allocated_time": 1758009871.9918983,
+      "access_count": 0,
+      "last_access": null,
+      "tablespace": "user_data"
+    },
+    "19": {
+      "allocated_time": 1758009871.9929612,
+      "access_count": 0,
+      "last_access": null,
+      "tablespace": "user_data"
+    },
+    "20": {
+      "allocated_time": 1758009871.9950023,
+      "access_count": 0,
+      "last_access": null,
+      "tablespace": "user_data"
+    },
+    "21": {
+      "allocated_time": 1758020538.4925568,
+      "access_count": 15,
+      "last_access": 1758030427.9579597,
+      "tablespace": "user_data"
+    },
+    "22": {
+      "allocated_time": 1758020538.4934788,
+      "access_count": 0,
+      "last_access": null,
+      "tablespace": "user_data"
+    },
+    "23": {
+      "allocated_time": 1758020538.4934788,
+      "access_count": 0,
+      "last_access": null,
+      "tablespace": "user_data"
+    },
+    "24": {
+      "allocated_time": 1758020538.494485,
+      "access_count": 0,
+      "last_access": null,
+      "tablespace": "user_data"
+    },
+    "25": {
+      "allocated_time": 1758025543.5131857,
+      "access_count": 9,
+      "last_access": 1758030427.9579597,
+      "tablespace": "user_data"
+    },
+    "26": {
+      "allocated_time": 1758025543.515317,
+      "access_count": 1,
+      "last_access": 1758025580.023545,
+      "tablespace": "user_data"
+    },
+    "27": {
+      "allocated_time": 1758025543.5163639,
+      "access_count": 1,
+      "last_access": 1758025580.025045,
+      "tablespace": "user_data"
+    },
+    "28": {
+      "allocated_time": 1758025543.5173857,
+      "access_count": 1,
+      "last_access": 1758025580.0260599,
+      "tablespace": "user_data"
+    },
+    "29": {
+      "allocated_time": 1758026198.0983832,
+      "access_count": 5,
+      "last_access": 1758030427.958979,
+      "tablespace": "user_data"
+    },
+    "30": {
+      "allocated_time": 1758026198.1003838,
+      "access_count": 0,
+      "last_access": null,
+      "tablespace": "user_data"
+    },
+    "31": {
+      "allocated_time": 1758026198.1013837,
+      "access_count": 0,
+      "last_access": null,
+      "tablespace": "user_data"
+    },
+    "32": {
+      "allocated_time": 1758026198.1036987,
+      "access_count": 0,
+      "last_access": null,
+      "tablespace": "user_data"
+    },
+    "33": {
+      "allocated_time": 1758029258.6324842,
+      "access_count": 7,
+      "last_access": 1758030427.958979,
+      "tablespace": "user_data"
+    },
+    "34": {
+      "allocated_time": 1758029258.633844,
+      "access_count": 1,
+      "last_access": 1758029317.7456174,
+      "tablespace": "user_data"
+    },
+    "35": {
+      "allocated_time": 1758029258.6348844,
+      "access_count": 1,
+      "last_access": 1758029317.7456174,
+      "tablespace": "user_data"
+    },
+    "36": {
+      "allocated_time": 1758029258.6360266,
+      "access_count": 1,
+      "last_access": 1758029317.7470555,
+      "tablespace": "user_data"
+    },
+    "37": {
+      "allocated_time": 1758029669.4994726,
+      "access_count": 7,
+      "last_access": 1758030427.9599876,
+      "tablespace": "user_data"
+    },
+    "38": {
+      "allocated_time": 1758029669.5004935,
+      "access_count": 1,
+      "last_access": 1758029710.6255703,
+      "tablespace": "user_data"
+    },
+    "39": {
+      "allocated_time": 1758029669.5015376,
+      "access_count": 1,
+      "last_access": 1758029710.6255703,
+      "tablespace": "user_data"
+    },
+    "40": {
+      "allocated_time": 1758029669.502599,
+      "access_count": 1,
+      "last_access": 1758029710.6265745,
+      "tablespace": "user_data"
+    },
+    "41": {
+      "allocated_time": 1758030193.1075575,
+      "access_count": 3,
+      "last_access": 1758030427.9599876,
+      "tablespace": "user_data"
+    },
+    "42": {
+      "allocated_time": 1758030193.1085765,
+      "access_count": 1,
+      "last_access": 1758030244.1956823,
+      "tablespace": "user_data"
+    },
+    "43": {
+      "allocated_time": 1758030193.1095996,
+      "access_count": 1,
+      "last_access": 1758030244.1966963,
+      "tablespace": "user_data"
+    },
+    "44": {
+      "allocated_time": 1758030193.1107533,
+      "access_count": 1,
+      "last_access": 1758030244.1966963,
+      "tablespace": "user_data"
+    },
+    "45": {
+      "allocated_time": 1758030439.8682227,
+      "access_count": 4,
+      "last_access": 1758042785.9169703,
+      "tablespace": "user_data"
+    },
+    "46": {
+      "allocated_time": 1758030439.8703027,
+      "access_count": 0,
+      "last_access": null,
+      "tablespace": "user_data"
+    },
+    "47": {
+      "allocated_time": 1758030439.8713143,
+      "access_count": 0,
+      "last_access": null,
+      "tablespace": "user_data"
+    },
+    "48": {
+      "allocated_time": 1758030439.8723342,
+      "access_count": 1,
+      "last_access": 1758072540.6729116,
+      "tablespace": "user_data"
+    },
+    "49": {
+      "allocated_time": 1758034961.4021268,
+      "access_count": 11,
+      "last_access": 1758042785.9179816,
+      "tablespace": "user_data"
+    },
+    "50": {
+      "allocated_time": 1758034961.403149,
+      "access_count": 1,
+      "last_access": 1758035022.9420552,
+      "tablespace": "user_data"
+    },
+    "51": {
+      "allocated_time": 1758034961.4051812,
+      "access_count": 1,
+      "last_access": 1758035022.9431832,
+      "tablespace": "user_data"
+    },
+    "52": {
+      "allocated_time": 1758034961.4062016,
+      "access_count": 1,
+      "last_access": 1758035022.9442282,
+      "tablespace": "user_data"
+    },
+    "53": {
+      "allocated_time": 1758035590.5652525,
+      "access_count": 4,
+      "last_access": 1758042785.9191353,
+      "tablespace": "user_data"
+    },
+    "54": {
+      "allocated_time": 1758035590.566271,
+      "access_count": 0,
+      "last_access": null,
+      "tablespace": "user_data"
+    },
+    "55": {
+      "allocated_time": 1758035590.568395,
+      "access_count": 0,
+      "last_access": null,
+      "tablespace": "user_data"
+    },
+    "56": {
+      "allocated_time": 1758035590.5694323,
+      "access_count": 0,
+      "last_access": null,
+      "tablespace": "user_data"
+    },
+    "57": {
+      "allocated_time": 1758037416.6482499,
+      "access_count": 8,
+      "last_access": 1758042785.9191353,
+      "tablespace": "user_data"
+    },
+    "58": {
+      "allocated_time": 1758037416.649903,
+      "access_count": 1,
+      "last_access": 1758037481.1000972,
+      "tablespace": "user_data"
+    },
+    "59": {
+      "allocated_time": 1758037416.650909,
+      "access_count": 1,
+      "last_access": 1758037481.1020436,
+      "tablespace": "user_data"
+    },
+    "60": {
+      "allocated_time": 1758037416.6519122,
+      "access_count": 1,
+      "last_access": 1758037481.1030529,
+      "tablespace": "user_data"
+    },
+    "61": {
+      "allocated_time": 1758039535.1584034,
+      "access_count": 8,
+      "last_access": 1758042785.9201536,
+      "tablespace": "user_data"
+    },
+    "62": {
+      "allocated_time": 1758039535.15941,
+      "access_count": 1,
+      "last_access": 1758039610.8637247,
+      "tablespace": "user_data"
+    },
+    "63": {
+      "allocated_time": 1758039535.1615891,
+      "access_count": 1,
+      "last_access": 1758039610.8647716,
+      "tablespace": "user_data"
+    },
+    "64": {
+      "allocated_time": 1758039535.1625977,
+      "access_count": 1,
+      "last_access": 1758039610.865744,
+      "tablespace": "user_data"
+    },
+    "65": {
+      "allocated_time": 1758041775.6826463,
+      "access_count": 9,
+      "last_access": 1758042785.9201536,
+      "tablespace": "user_data"
+    },
+    "66": {
+      "allocated_time": 1758041775.6847017,
+      "access_count": 1,
+      "last_access": 1758041829.3501883,
+      "tablespace": "user_data"
+    },
+    "67": {
+      "allocated_time": 1758041775.6873946,
+      "access_count": 1,
+      "last_access": 1758041829.3517044,
+      "tablespace": "user_data"
+    },
+    "68": {
+      "allocated_time": 1758041775.6883945,
+      "access_count": 1,
+      "last_access": 1758041829.3517044,
+      "tablespace": "user_data"
+    },
+    "69": {
+      "allocated_time": 1758042389.0079956,
+      "access_count": 8,
+      "last_access": 1758042785.9212124,
+      "tablespace": "user_data"
+    },
+    "70": {
+      "allocated_time": 1758042389.0100882,
+      "access_count": 1,
+      "last_access": 1758042440.0493748,
+      "tablespace": "user_data"
+    },
+    "71": {
+      "allocated_time": 1758042389.0125859,
+      "access_count": 1,
+      "last_access": 1758042440.0497448,
+      "tablespace": "user_data"
+    },
+    "72": {
+      "allocated_time": 1758042389.0138621,
+      "access_count": 1,
+      "last_access": 1758042440.050751,
+      "tablespace": "user_data"
+    },
+    "73": {
+      "allocated_time": 1758042812.8068674,
+      "access_count": 13,
+      "last_access": 1758050332.367137,
+      "tablespace": "user_data"
+    },
+    "74": {
+      "allocated_time": 1758042812.8089051,
+      "access_count": 6,
+      "last_access": 1758043116.0338533,
+      "tablespace": "user_data"
+    },
+    "75": {
+      "allocated_time": 1758042812.8109043,
+      "access_count": 4,
+      "last_access": 1758043025.9940703,
+      "tablespace": "user_data"
+    },
+    "76": {
+      "allocated_time": 1758042812.8120394,
+      "access_count": 15,
+      "last_access": 1758072390.6298814,
+      "tablespace": "user_data"
+    },
+    "77": {
+      "allocated_time": 1758045406.0113423,
+      "access_count": 13,
+      "last_access": 1758072390.628587,
+      "tablespace": "user_data"
+    },
+    "78": {
+      "allocated_time": 1758045406.0155637,
+      "access_count": 10,
+      "last_access": 1758072390.628587,
+      "tablespace": "user_data"
+    },
+    "79": {
+      "allocated_time": 1758045406.0176194,
+      "access_count": 18,
+      "last_access": 1758072390.6309397,
+      "tablespace": "user_data"
+    },
+    "80": {
+      "allocated_time": 1758045406.0198445,
+      "access_count": 2,
+      "last_access": 1758048687.160163,
+      "tablespace": "user_data"
+    },
+    "81": {
+      "allocated_time": 1758048445.8035445,
+      "access_count": 9,
+      "last_access": 1758072390.6309397,
+      "tablespace": "user_data"
+    },
+    "82": {
+      "allocated_time": 1758048445.8046062,
+      "access_count": 1,
+      "last_access": 1758048496.4248152,
+      "tablespace": "user_data"
+    },
+    "83": {
+      "allocated_time": 1758048445.805621,
+      "access_count": 1,
+      "last_access": 1758048496.4258661,
+      "tablespace": "user_data"
+    },
+    "84": {
+      "allocated_time": 1758048445.8071506,
+      "access_count": 1,
+      "last_access": 1758048496.426869,
+      "tablespace": "user_data"
+    },
+    "85": {
+      "allocated_time": 1758071761.6020544,
+      "access_count": 9,
+      "last_access": 1758073648.3725057,
+      "tablespace": "user_data"
+    },
+    "86": {
+      "allocated_time": 1758071761.6045318,
+      "access_count": 7,
+      "last_access": 1758073588.3539922,
+      "tablespace": "user_data"
+    },
+    "87": {
+      "allocated_time": 1758071761.6055934,
+      "access_count": 1,
+      "last_access": 1758071832.0580492,
+      "tablespace": "user_data"
+    },
+    "88": {
+      "allocated_time": 1758071761.606614,
+      "access_count": 1,
+      "last_access": 1758071832.0588183,
+      "tablespace": "user_data"
+    },
+    "89": {
+      "allocated_time": 1758072472.7078283,
+      "access_count": 9,
+      "last_access": 1758266927.8321087,
+      "tablespace": "user_data"
+    },
+    "90": {
+      "allocated_time": 1758072472.7101536,
+      "access_count": 0,
+      "last_access": null,
+      "tablespace": "user_data"
+    },
+    "91": {
+      "allocated_time": 1758072472.711629,
+      "access_count": 0,
+      "last_access": null,
+      "tablespace": "user_data"
+    },
+    "92": {
+      "allocated_time": 1758072472.712954,
+      "access_count": 0,
+      "last_access": null,
+      "tablespace": "user_data"
+    },
+    "93": {
+      "allocated_time": 1758072520.7457802,
+      "access_count": 1,
+      "last_access": 1758072540.6747925,
+      "tablespace": "default"
+    },
+    "94": {
+      "allocated_time": 1758072520.7467942,
+      "access_count": 1,
+      "last_access": 1758072540.6773245,
+      "tablespace": "default"
+    },
+    "95": {
+      "allocated_time": 1758072520.7482789,
+      "access_count": 1,
+      "last_access": 1758072540.6773245,
+      "tablespace": "default"
+    },
+    "96": {
+      "allocated_time": 1758072520.7495513,
+      "access_count": 1,
+      "last_access": 1758072540.678825,
+      "tablespace": "default"
+    },
+    "97": {
+      "allocated_time": 1758072528.2804136,
+      "access_count": 1,
+      "last_access": 1758072540.6798368,
+      "tablespace": "default"
+    },
+    "98": {
+      "allocated_time": 1758072528.2816856,
+      "access_count": 1,
+      "last_access": 1758072540.6798368,
+      "tablespace": "default"
+    },
+    "99": {
+      "allocated_time": 1758072528.283748,
+      "access_count": 1,
+      "last_access": 1758072540.6869545,
+      "tablespace": "default"
+    },
+    "100": {
+      "allocated_time": 1758072528.2868514,
+      "access_count": 1,
+      "last_access": 1758072540.6869545,
+      "tablespace": "default"
+    },
+    "101": {
+      "allocated_time": 1758072541.5865254,
+      "access_count": 6,
+      "last_access": 1758266927.828001,
+      "tablespace": "default"
+    },
+    "102": {
+      "allocated_time": 1758072541.5887816,
+      "access_count": 6,
+      "last_access": 1758266927.8300009,
+      "tablespace": "default"
+    },
+    "103": {
+      "allocated_time": 1758072541.592872,
+      "access_count": 6,
+      "last_access": 1758266927.8311093,
+      "tablespace": "default"
+    },
+    "104": {
+      "allocated_time": 1758072541.594912,
+      "access_count": 0,
+      "last_access": null,
+      "tablespace": "default"
+    },
+    "105": {
+      "allocated_time": 1758079369.3429742,
+      "access_count": 2,
+      "last_access": 1758079417.5630708,
+      "tablespace": "user_data"
+    },
+    "106": {
+      "allocated_time": 1758079369.3465636,
+      "access_count": 1,
+      "last_access": 1758079417.5640721,
+      "tablespace": "user_data"
+    },
+    "107": {
+      "allocated_time": 1758079369.3486364,
+      "access_count": 0,
+      "last_access": null,
+      "tablespace": "user_data"
+    },
+    "108": {
+      "allocated_time": 1758079369.3499444,
+      "access_count": 0,
+      "last_access": null,
+      "tablespace": "user_data"
+    },
+    "109": {
+      "allocated_time": 1758266975.7811377,
+      "access_count": 11,
+      "last_access": 1758268368.2028246,
+      "tablespace": "user_data"
+    },
+    "110": {
+      "allocated_time": 1758266975.7831368,
+      "access_count": 7,
+      "last_access": 1758268698.3221276,
+      "tablespace": "user_data"
+    },
+    "111": {
+      "allocated_time": 1758266975.7851365,
+      "access_count": 2,
+      "last_access": 1758267347.8696628,
+      "tablespace": "user_data"
+    },
+    "112": {
+      "allocated_time": 1758266975.78715,
+      "access_count": 2,
+      "last_access": 1758268428.2236316,
+      "tablespace": "user_data"
+    }
+  },
+  "page_tablespaces": {
+    "1": "user_data",
+    "2": "user_data",
+    "3": "user_data",
+    "4": "user_data",
+    "5": "user_data",
+    "6": "user_data",
+    "7": "user_data",
+    "8": "user_data",
+    "9": "user_data",
+    "10": "user_data",
+    "11": "user_data",
+    "12": "user_data",
+    "13": "user_data",
+    "14": "user_data",
+    "15": "user_data",
+    "16": "user_data",
+    "17": "user_data",
+    "18": "user_data",
+    "19": "user_data",
+    "20": "user_data",
+    "21": "user_data",
+    "22": "user_data",
+    "23": "user_data",
+    "24": "user_data",
+    "25": "user_data",
+    "26": "user_data",
+    "27": "user_data",
+    "28": "user_data",
+    "29": "user_data",
+    "30": "user_data",
+    "31": "user_data",
+    "32": "user_data",
+    "33": "user_data",
+    "34": "user_data",
+    "35": "user_data",
+    "36": "user_data",
+    "37": "user_data",
+    "38": "user_data",
+    "39": "user_data",
+    "40": "user_data",
+    "41": "user_data",
+    "42": "user_data",
+    "43": "user_data",
+    "44": "user_data",
+    "45": "user_data",
+    "46": "user_data",
+    "47": "user_data",
+    "48": "user_data",
+    "49": "user_data",
+    "50": "user_data",
+    "51": "user_data",
+    "52": "user_data",
+    "53": "user_data",
+    "54": "user_data",
+    "55": "user_data",
+    "56": "user_data",
+    "57": "user_data",
+    "58": "user_data",
+    "59": "user_data",
+    "60": "user_data",
+    "61": "user_data",
+    "62": "user_data",
+    "63": "user_data",
+    "64": "user_data",
+    "65": "user_data",
+    "66": "user_data",
+    "67": "user_data",
+    "68": "user_data",
+    "69": "user_data",
+    "70": "user_data",
+    "71": "user_data",
+    "72": "user_data",
+    "73": "user_data",
+    "74": "user_data",
+    "75": "user_data",
+    "76": "user_data",
+    "77": "user_data",
+    "78": "user_data",
+    "79": "user_data",
+    "80": "user_data",
+    "81": "user_data",
+    "82": "user_data",
+    "83": "user_data",
+    "84": "user_data",
+    "85": "user_data",
+    "86": "user_data",
+    "87": "user_data",
+    "88": "user_data",
+    "89": "user_data",
+    "90": "user_data",
+    "91": "user_data",
+    "92": "user_data",
+    "93": "default",
+    "94": "default",
+    "95": "default",
+    "96": "default",
+    "97": "default",
+    "98": "default",
+    "99": "default",
+    "100": "default",
+    "101": "default",
+    "102": "default",
+    "103": "default",
+    "104": "default",
+    "105": "user_data",
+    "106": "user_data",
+    "107": "user_data",
+    "108": "user_data",
+    "109": "user_data",
+    "110": "user_data",
+    "111": "user_data",
+    "112": "user_data"
+  },
+  "last_modification": 1758269420.2417216,
+  "version": "1.0",
+  "total_allocated": 112,
+  "total_free": 0
+}

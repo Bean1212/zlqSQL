@@ -1,0 +1,8 @@
+{
+  "name": "young_customers_view",
+  "definition": "CREATE  VIEW young_customers_view AS SELECT customer_id, name, city, age FROM customers7 WHERE age < 35",
+  "columns": null,
+  "materialized": false,
+  "with_check_option": false,
+  "type": "VIEW"
+}

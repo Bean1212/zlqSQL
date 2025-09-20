@@ -1,0 +1,11 @@
+{
+  "default": {
+    "name": "default",
+    "file_path": "index_data/idx_orders_amount\\default_tablespace.db",
+    "size_mb": 100,
+    "used_mb": 0,
+    "created_time": 1758069966.377098,
+    "is_default": true,
+    "status": "active"
+  }
+}

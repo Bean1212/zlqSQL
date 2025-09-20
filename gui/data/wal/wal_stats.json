@@ -1,0 +1,46 @@
+{
+  "timestamp": 1758269420.238682,
+  "uptime": 2492.517810821533,
+  "metrics": {
+    "total_writes": 152,
+    "total_bytes_written": 0,
+    "average_write_latency": 0.04743394397553943,
+    "max_write_latency": 0.9961128234863281,
+    "total_syncs": 0,
+    "average_sync_latency": 0.0,
+    "checkpoint_count": 0,
+    "average_checkpoint_duration": 0.0,
+    "recovery_count": 1,
+    "recovery_duration_ms": 127.23684310913086,
+    "pages_recovered": 162,
+    "transactions_rolled_back": 1,
+    "current_file_count": 0,
+    "total_file_size_mb": 0.0,
+    "file_rotation_count": 0,
+    "write_errors": 0,
+    "sync_errors": 0,
+    "corruption_detected": 0,
+    "writes_per_second": 0.09686328511969071,
+    "mb_per_second": 0.0
+  },
+  "health": {
+    "status": "degraded",
+    "issues": [
+      "Low throughput: 0.10 writes/sec",
+      "Long time since last checkpoint: 2493 seconds"
+    ],
+    "uptime_seconds": 2492.5188438892365,
+    "last_checkpoint_ago": 2492.5188438892365,
+    "metrics_summary": {
+      "total_writes": 152,
+      "total_mb_written": 0.0,
+      "average_write_latency_ms": 0.05,
+      "max_write_latency_ms": 1.0,
+      "writes_per_second": 0.1,
+      "mb_per_second": 0.0,
+      "checkpoint_count": 0,
+      "error_count": 0,
+      "corruption_count": 0
+    }
+  }
+}

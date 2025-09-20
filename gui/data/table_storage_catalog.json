@@ -1,0 +1,566 @@
+{
+  "version": "1.0",
+  "created_time": 1758268397.3423166,
+  "table_count": 43,
+  "tables": [
+    {
+      "table_name": "employees11",
+      "pages": [
+        1
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1757987366.0430381,
+      "last_modified": 1757987366.0430381,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "customers",
+      "pages": [
+        5
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1757988944.8153787,
+      "last_modified": 1757988944.8153787,
+      "total_page_allocations": 1,
+      "total_page_reads": 2,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "orders",
+      "pages": [
+        6
+      ],
+      "estimated_record_size": 35,
+      "tablespace_name": "user_data",
+      "created_time": 1757988969.8187044,
+      "last_modified": 1757988969.8187044,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "products",
+      "pages": [
+        7
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1757988988.714414,
+      "last_modified": 1757988988.714414,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "customers1",
+      "pages": [
+        9
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1757990351.8705246,
+      "last_modified": 1757990393.3387616,
+      "total_page_allocations": 1,
+      "total_page_reads": 7,
+      "total_page_writes": 3
+    },
+    {
+      "table_name": "orders1",
+      "pages": [
+        10
+      ],
+      "estimated_record_size": 35,
+      "tablespace_name": "user_data",
+      "created_time": 1757990404.5450716,
+      "last_modified": 1757990463.7887404,
+      "total_page_allocations": 1,
+      "total_page_reads": 4,
+      "total_page_writes": 4
+    },
+    {
+      "table_name": "products1",
+      "pages": [
+        11
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1757990477.1374192,
+      "last_modified": 1757990517.27625,
+      "total_page_allocations": 1,
+      "total_page_reads": 3,
+      "total_page_writes": 3
+    },
+    {
+      "table_name": "customers2",
+      "pages": [
+        12
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1757990780.3486152,
+      "last_modified": 1757990780.3486152,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "customers4",
+      "pages": [
+        13
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1757991343.6326635,
+      "last_modified": 1757991400.1340284,
+      "total_page_allocations": 1,
+      "total_page_reads": 6,
+      "total_page_writes": 3
+    },
+    {
+      "table_name": "customers5",
+      "pages": [
+        14
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1757991639.7709296,
+      "last_modified": 1757991639.7709296,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "customers6",
+      "pages": [
+        17
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1758009871.9950023,
+      "last_modified": 1758009871.9950023,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "customers14",
+      "pages": [
+        21
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1758020538.494485,
+      "last_modified": 1758020538.494485,
+      "total_page_allocations": 1,
+      "total_page_reads": 1,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "customers15",
+      "pages": [
+        25
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1758025543.5184064,
+      "last_modified": 1758025543.5184064,
+      "total_page_allocations": 1,
+      "total_page_reads": 1,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "customers16",
+      "pages": [
+        29
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1758026198.104722,
+      "last_modified": 1758026198.104722,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "customers18",
+      "pages": [
+        33
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1758029258.637333,
+      "last_modified": 1758029258.637333,
+      "total_page_allocations": 1,
+      "total_page_reads": 1,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "customers19",
+      "pages": [
+        37
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1758029669.5036433,
+      "last_modified": 1758029669.5036433,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "customers20",
+      "pages": [
+        41
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1758030193.1107533,
+      "last_modified": 1758030193.1107533,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "customers21",
+      "pages": [
+        45
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1758030439.8733544,
+      "last_modified": 1758030439.8733544,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "customers22",
+      "pages": [
+        49
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1758034961.407246,
+      "last_modified": 1758034961.407246,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "customers23",
+      "pages": [
+        53
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1758035590.5717835,
+      "last_modified": 1758035590.5717835,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "customers24",
+      "pages": [
+        57
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1758037416.6529267,
+      "last_modified": 1758037416.6529267,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "customers26",
+      "pages": [
+        61
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1758039535.1636007,
+      "last_modified": 1758039535.1636007,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "customers30",
+      "pages": [
+        65
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1758041775.6893947,
+      "last_modified": 1758041775.6893947,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "customers31",
+      "pages": [
+        69
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1758042389.014901,
+      "last_modified": 1758042389.014901,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "customers32",
+      "pages": [
+        73
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1758042812.8140702,
+      "last_modified": 1758043212.7518942,
+      "total_page_allocations": 1,
+      "total_page_reads": 15,
+      "total_page_writes": 5
+    },
+    {
+      "table_name": "orders32",
+      "pages": [
+        74
+      ],
+      "estimated_record_size": 35,
+      "tablespace_name": "user_data",
+      "created_time": 1758042881.1510773,
+      "last_modified": 1758042925.1652915,
+      "total_page_allocations": 1,
+      "total_page_reads": 10,
+      "total_page_writes": 4
+    },
+    {
+      "table_name": "products32",
+      "pages": [
+        75
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1758042944.9740195,
+      "last_modified": 1758042983.3464386,
+      "total_page_allocations": 1,
+      "total_page_reads": 4,
+      "total_page_writes": 3
+    },
+    {
+      "table_name": "accounts",
+      "pages": [
+        76
+      ],
+      "estimated_record_size": 61,
+      "tablespace_name": "user_data",
+      "created_time": 1758045051.5594609,
+      "last_modified": 1758045465.2473736,
+      "total_page_allocations": 1,
+      "total_page_reads": 1,
+      "total_page_writes": 1
+    },
+    {
+      "table_name": "transactions",
+      "pages": [
+        77
+      ],
+      "estimated_record_size": 17,
+      "tablespace_name": "user_data",
+      "created_time": 1758045136.3765564,
+      "last_modified": 1758045136.3765564,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "accounts1",
+      "pages": [
+        77
+      ],
+      "estimated_record_size": 61,
+      "tablespace_name": "user_data",
+      "created_time": 1758045406.020858,
+      "last_modified": 1758045930.924566,
+      "total_page_allocations": 1,
+      "total_page_reads": 8,
+      "total_page_writes": 4
+    },
+    {
+      "table_name": "transactions1",
+      "pages": [
+        78
+      ],
+      "estimated_record_size": 17,
+      "tablespace_name": "user_data",
+      "created_time": 1758045438.7847865,
+      "last_modified": 1758045531.1653593,
+      "total_page_allocations": 1,
+      "total_page_reads": 2,
+      "total_page_writes": 1
+    },
+    {
+      "table_name": "orders3",
+      "pages": [
+        79
+      ],
+      "estimated_record_size": 35,
+      "tablespace_name": "user_data",
+      "created_time": 1758047140.7791605,
+      "last_modified": 1758047140.7791605,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "orders5",
+      "pages": [
+        81
+      ],
+      "estimated_record_size": 35,
+      "tablespace_name": "user_data",
+      "created_time": 1758048445.8081586,
+      "last_modified": 1758048445.8081586,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "accounts2",
+      "pages": [
+        85
+      ],
+      "estimated_record_size": 61,
+      "tablespace_name": "user_data",
+      "created_time": 1758071761.6076572,
+      "last_modified": 1758071761.6076572,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "transactions2",
+      "pages": [
+        86
+      ],
+      "estimated_record_size": 17,
+      "tablespace_name": "user_data",
+      "created_time": 1758071774.370601,
+      "last_modified": 1758071774.370601,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "users3",
+      "pages": [
+        89
+      ],
+      "estimated_record_size": 159,
+      "tablespace_name": "user_data",
+      "created_time": 1758072472.7144332,
+      "last_modified": 1758072472.7144332,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "customers42",
+      "pages": [
+        105
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1758079369.3513243,
+      "last_modified": 1758079369.386027,
+      "total_page_allocations": 1,
+      "total_page_reads": 3,
+      "total_page_writes": 3
+    },
+    {
+      "table_name": "orders42",
+      "pages": [
+        106
+      ],
+      "estimated_record_size": 35,
+      "tablespace_name": "user_data",
+      "created_time": 1758079391.665183,
+      "last_modified": 1758079391.665183,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "customers7",
+      "pages": [
+        109
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1758266975.7891572,
+      "last_modified": 1758268046.7828977,
+      "total_page_allocations": 1,
+      "total_page_reads": 14,
+      "total_page_writes": 5
+    },
+    {
+      "table_name": "orders7",
+      "pages": [
+        110
+      ],
+      "estimated_record_size": 35,
+      "tablespace_name": "user_data",
+      "created_time": 1758267208.958838,
+      "last_modified": 1758267209.0002782,
+      "total_page_allocations": 1,
+      "total_page_reads": 10,
+      "total_page_writes": 4
+    },
+    {
+      "table_name": "products7",
+      "pages": [
+        111
+      ],
+      "estimated_record_size": 93,
+      "tablespace_name": "user_data",
+      "created_time": 1758267227.3886433,
+      "last_modified": 1758267227.4158168,
+      "total_page_allocations": 1,
+      "total_page_reads": 4,
+      "total_page_writes": 3
+    },
+    {
+      "table_name": "accounts7",
+      "pages": [
+        112
+      ],
+      "estimated_record_size": 61,
+      "tablespace_name": "user_data",
+      "created_time": 1758268383.151924,
+      "last_modified": 1758268383.151924,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    },
+    {
+      "table_name": "transactions7",
+      "pages": [
+        113
+      ],
+      "estimated_record_size": 17,
+      "tablespace_name": "user_data",
+      "created_time": 1758268397.3413205,
+      "last_modified": 1758268397.3413205,
+      "total_page_allocations": 1,
+      "total_page_reads": 0,
+      "total_page_writes": 0
+    }
+  ]
+}

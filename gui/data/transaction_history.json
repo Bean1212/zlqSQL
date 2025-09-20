@@ -1,0 +1,334 @@
+[
+  {
+    "txn_id": 1,
+    "state": "ABORTED",
+    "isolation_level": 1,
+    "start_time": 1757989016.45757,
+    "end_time": 1757989694.5192714,
+    "modified_pages": [
+      5,
+      6,
+      7
+    ],
+    "read_set": [],
+    "write_set": [
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "txn_id": 2,
+    "state": "ABORTED",
+    "isolation_level": 1,
+    "start_time": 1757990367.2996035,
+    "end_time": 1757990575.3252022,
+    "modified_pages": [
+      9,
+      10,
+      11
+    ],
+    "read_set": [],
+    "write_set": [
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "txn_id": 4,
+    "state": "ABORTED",
+    "isolation_level": 1,
+    "start_time": 1757991461.4945924,
+    "end_time": 1757991461.4971302,
+    "modified_pages": [],
+    "read_set": [],
+    "write_set": []
+  },
+  {
+    "txn_id": 3,
+    "state": "ABORTED",
+    "isolation_level": 1,
+    "start_time": 1757991355.8394024,
+    "end_time": 1757991461.4983122,
+    "modified_pages": [
+      13
+    ],
+    "read_set": [],
+    "write_set": [
+      13
+    ]
+  },
+  {
+    "txn_id": 5,
+    "state": "COMMITTED",
+    "isolation_level": 1,
+    "start_time": 1758003979.0570376,
+    "end_time": 1758004045.3447263,
+    "modified_pages": [
+      13
+    ],
+    "read_set": [],
+    "write_set": [
+      13
+    ]
+  },
+  {
+    "txn_id": 6,
+    "state": "ABORTED",
+    "isolation_level": 1,
+    "start_time": 1758009891.4115348,
+    "end_time": 1758009976.9656231,
+    "modified_pages": [
+      17
+    ],
+    "read_set": [],
+    "write_set": [
+      17
+    ]
+  },
+  {
+    "txn_id": 7,
+    "state": "ABORTED",
+    "isolation_level": 1,
+    "start_time": 1758020552.6953657,
+    "end_time": 1758020593.0502994,
+    "modified_pages": [
+      21
+    ],
+    "read_set": [],
+    "write_set": [
+      21
+    ]
+  },
+  {
+    "txn_id": 8,
+    "state": "ABORTED",
+    "isolation_level": 1,
+    "start_time": 1758025555.60415,
+    "end_time": 1758025682.0840805,
+    "modified_pages": [
+      25
+    ],
+    "read_set": [],
+    "write_set": [
+      25
+    ]
+  },
+  {
+    "txn_id": 9,
+    "state": "ABORTED",
+    "isolation_level": 1,
+    "start_time": 1758029272.725696,
+    "end_time": 1758029350.0863242,
+    "modified_pages": [
+      33
+    ],
+    "read_set": [],
+    "write_set": [
+      33
+    ]
+  },
+  {
+    "txn_id": 10,
+    "state": "ABORTED",
+    "isolation_level": 1,
+    "start_time": 1758029684.6962492,
+    "end_time": 1758029780.1425593,
+    "modified_pages": [
+      37
+    ],
+    "read_set": [],
+    "write_set": [
+      37
+    ]
+  },
+  {
+    "txn_id": 11,
+    "state": "ABORTED",
+    "isolation_level": 1,
+    "start_time": 1758030206.0279264,
+    "end_time": 1758030244.2064395,
+    "modified_pages": [
+      41
+    ],
+    "read_set": [],
+    "write_set": [
+      41
+    ]
+  },
+  {
+    "txn_id": 12,
+    "state": "ABORTED",
+    "isolation_level": 1,
+    "start_time": 1758034978.87068,
+    "end_time": 1758035022.950642,
+    "modified_pages": [
+      49
+    ],
+    "read_set": [],
+    "write_set": [
+      49
+    ]
+  },
+  {
+    "txn_id": 14,
+    "state": "ABORTED",
+    "isolation_level": 1,
+    "start_time": 1758036372.6635377,
+    "end_time": 1758036372.6645453,
+    "modified_pages": [],
+    "read_set": [],
+    "write_set": []
+  },
+  {
+    "txn_id": 16,
+    "state": "ABORTED",
+    "isolation_level": 1,
+    "start_time": 1758037481.1044333,
+    "end_time": 1758037481.1129072,
+    "modified_pages": [],
+    "read_set": [],
+    "write_set": []
+  },
+  {
+    "txn_id": 17,
+    "state": "ABORTED",
+    "isolation_level": 1,
+    "start_time": 1758038041.8668716,
+    "end_time": 1758038041.870624,
+    "modified_pages": [],
+    "read_set": [],
+    "write_set": []
+  },
+  {
+    "txn_id": 19,
+    "state": "ABORTED",
+    "isolation_level": 1,
+    "start_time": 1758039610.8667555,
+    "end_time": 1758039615.8682158,
+    "modified_pages": [],
+    "read_set": [],
+    "write_set": []
+  },
+  {
+    "txn_id": 18,
+    "state": "ABORTED",
+    "isolation_level": 1,
+    "start_time": 1758039548.3180113,
+    "end_time": 1758039615.870225,
+    "modified_pages": [
+      61
+    ],
+    "read_set": [],
+    "write_set": [
+      61
+    ]
+  },
+  {
+    "txn_id": 21,
+    "state": "ABORTED",
+    "isolation_level": 1,
+    "start_time": 1758041905.5074117,
+    "end_time": 1758041910.5113146,
+    "modified_pages": [],
+    "read_set": [],
+    "write_set": []
+  },
+  {
+    "txn_id": 20,
+    "state": "ABORTED",
+    "isolation_level": 1,
+    "start_time": 1758041788.4045303,
+    "end_time": 1758041910.51239,
+    "modified_pages": [
+      65
+    ],
+    "read_set": [
+      65
+    ],
+    "write_set": [
+      65
+    ]
+  },
+  {
+    "txn_id": 23,
+    "state": "ABORTED",
+    "isolation_level": 1,
+    "start_time": 1758045207.9764097,
+    "end_time": 1758045285.2037683,
+    "modified_pages": [
+      77
+    ],
+    "read_set": [],
+    "write_set": [
+      77
+    ]
+  },
+  {
+    "txn_id": 25,
+    "state": "COMMITTED",
+    "isolation_level": 1,
+    "start_time": 1758045510.4220326,
+    "end_time": 1758045571.7935128,
+    "modified_pages": [
+      78
+    ],
+    "read_set": [],
+    "write_set": [
+      78
+    ]
+  },
+  {
+    "txn_id": 27,
+    "state": "ABORTED",
+    "isolation_level": 1,
+    "start_time": 1758071820.2184045,
+    "end_time": 1758071915.378331,
+    "modified_pages": [
+      86
+    ],
+    "read_set": [],
+    "write_set": [
+      86
+    ]
+  },
+  {
+    "txn_id": 28,
+    "state": "COMMITTED",
+    "isolation_level": 1,
+    "start_time": 1758073548.8211753,
+    "end_time": 1758073601.1545923,
+    "modified_pages": [
+      86
+    ],
+    "read_set": [],
+    "write_set": [
+      86
+    ]
+  },
+  {
+    "txn_id": 29,
+    "state": "ABORTED",
+    "isolation_level": 1,
+    "start_time": 1758073617.9153564,
+    "end_time": 1758073638.827565,
+    "modified_pages": [],
+    "read_set": [],
+    "write_set": []
+  },
+  {
+    "txn_id": 31,
+    "state": "COMMITTED",
+    "isolation_level": 1,
+    "start_time": 1758268430.9761848,
+    "end_time": 1758268571.9799418,
+    "modified_pages": [
+      113
+    ],
+    "read_set": [],
+    "write_set": [
+      113
+    ]
+  }
+]

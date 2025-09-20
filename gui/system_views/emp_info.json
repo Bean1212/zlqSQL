@@ -1,0 +1,1 @@
+{"name": "emp_info", "columns": ["emp_name", "department", "pay"], "materialized": false, "with_check_option": false, "type": "VIEW"}
